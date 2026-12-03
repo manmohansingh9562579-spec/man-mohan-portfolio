@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowRight, Download, Github, Linkedin, MapPin } from 'lucide-react';
 import HeroScene from './hero/HeroScene';
 import DeveloperSimulation from './hero/DeveloperSimulation';
+import RoleTypewriter from './RoleTypewriter';
 import Reveal from './Reveal';
 import { site } from '@/lib/site';
 
@@ -27,6 +28,7 @@ export default function Hero() {
             <p className="mt-7 font-mono text-xs uppercase tracking-[0.24em] text-muted sm:text-sm">
               <span className="text-accent">Build.</span> Engineer. Innovate.
             </p>
+            <RoleTypewriter />
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted md:text-lg">
               I build full-stack applications, explore backend engineering and turn practical ideas into software people can use.
             </p>
