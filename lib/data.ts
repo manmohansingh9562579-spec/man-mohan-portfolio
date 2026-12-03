@@ -114,8 +114,10 @@ export const timeline: TimelineItem[] = [
 export const milestones = [
   { title: 'TeamForge deployed', text: 'A full-stack collaboration platform with authentication, a database layer and tests, deployed on Vercel.', href: projects[0].github, label: 'View repository' },
   { title: 'TrodoMiles deployed', text: 'A live travel discovery experience for destinations across India.', href: projects[1].live, label: 'Open live site' },
-  { title: 'Code Canvas participant', text: 'Took part in a university-level build and collaboration experience in 2026.', href: '', label: '' },
-  { title: 'Smart India Hackathon 2026', text: 'Preparing a solution around email phishing detection.', href: '', label: '' },
+  { title: 'MERN Stack Certificate', text: 'Certificate program through the Sector Skill Council, NASSCOM (August 2026).', href: '', label: '' },
+  { title: 'Indore Level Hackathon 2026', text: 'Participation certificate for the event organised by DAVV, Indore (March 2026).', href: '', label: '' },
+  { title: 'Career Catalyst 4.0', text: 'Selected for the AI/ML domain through the AWS Cloud Club at Medi-Caps University.', href: '', label: '' },
+  { title: 'Code Canvas 2026', text: 'Participated in a university-level coding and hackathon event.', href: '', label: '' },
 ];
 
 export type BuildStatus = 'Active' | 'Planned' | 'Completed';
