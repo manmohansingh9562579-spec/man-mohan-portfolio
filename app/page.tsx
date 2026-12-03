@@ -11,10 +11,12 @@ const Experience = dynamic(() => import('@/components/Experience'));
 const Achievements = dynamic(() => import('@/components/Achievements'));
 const Contact = dynamic(() => import('@/components/Contact'));
 import Footer from '@/components/Footer';
+import ScrollProgress from '@/components/ScrollProgress';
 
 export default function Home() {
   return (
     <>
+      <ScrollProgress />
       <Header />
       <main>
         <Hero />
